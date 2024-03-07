@@ -1,7 +1,7 @@
 from flask import Flask, request, make_response, redirect, render_template
 
 #variable de tipo lista para iterar
-todos= ['todo1', 'todo2', 'todo3', 'todo4']
+todos= ['Generar informe', 'Cierre período', 'Revisión de Act.', 'Resumen Elit']
 #iniciar el app nombre de aplicacion igual al nombre del archivo
 app = Flask(__name__)
 #esto es el arranque de la ruta con @app.route colocas las rutas para despligue

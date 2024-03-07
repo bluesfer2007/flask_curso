@@ -1,10 +1,17 @@
 
-{%extends 'file_base.html' %}
+{% extends 'file_base.html' %}
+{% block title %} 
+{{super()}}
+    Bienvenido HTML hello 
+{% endblock %}
+
+{% include 'file_base.html' %}
+{%block content %}
     <h1>User IP</h1>
     {% if user_ip %}
     <p>La dirección IP del usuario es: {{ user_ip }}</p>
     <p>esto es una varianble estatica: {{ variable_ejem}}</p>
-    <p>esto es una lista de valores: {{ todos}}</p>
+    
 
     {% else %}
 
@@ -12,6 +19,7 @@
     {% endif %}
     <ul>
         {% for to in todos %}
-            <li>{{to}}</li>
+            <li>Esta es la actividad: {{to}}</li>
         {%endfor%}
     </ul>
+{% endblock %}
