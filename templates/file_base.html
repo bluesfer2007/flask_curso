@@ -3,25 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>
-    {% block title %}    
-    Curso Flask unir HTML
-    {%endblock%}
-    </title>
-    <link rel="stylesheet" href="/static/css/styles.css">
+    <title>Plantilla con Header</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+{% block content}
     <header>
+        {% block menu %}
         <nav>
             <ul>
-                <li><a href="{{url_for('index')}}">Home</a></li>
+                <li><a href="#">Home</a></li>
                 <li><a href="#">Blog</a></li>
+                <li><a href="{{url_for('graficos_js')}}">Graficos</a></li>
             </ul>
         </nav>
+        {% endblock %}
     </header>
+{% endblock %}
 
 </body>
+</html>
 
    
 </body>

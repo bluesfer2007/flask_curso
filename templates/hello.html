@@ -1,12 +1,6 @@
 
-{% extends 'file_base.html' %}
-{% block title %} 
-{{super()}}
-    Bienvenido HTML hello 
-{% endblock %}
 
-{% include 'file_base.html' %}
-{%block content %}
+{%extends 'file_base.html' %}
     <h1>User IP</h1>
     {% if user_ip %}
     <p>La dirección IP del usuario es: {{ user_ip }}</p>
