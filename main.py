@@ -42,7 +42,9 @@ def hello():
 def graficos_js():
     return render_template('graficos.html')
 
-
+@app.route('/cursojavascript')
+def curso_js():
+    return render_template('cursojavascript.html')
 
 
 if __name__=='__main__':

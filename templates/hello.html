@@ -1,8 +1,11 @@
 
 
 {%extends 'file_base.html' %}
+
     <h1>User IP</h1>
+
     {% if user_ip %}
+    
     <p>La dirección IP del usuario es: {{ user_ip }}</p>
     <p>esto es una varianble estatica: {{ variable_ejem}}</p>
     
@@ -10,10 +13,13 @@
     {% else %}
 
     <a href="{{url_for('index')}}">Ir al Inicio</a>
+
     {% endif %}
+    
     <ul>
         {% for to in todos %}
             <li>Esta es la actividad: {{to}}</li>
+
         {%endfor%}
+
     </ul>
-{% endblock %}
