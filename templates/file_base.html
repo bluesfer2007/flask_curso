@@ -3,23 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plantilla con Header</title>
-    <link rel="stylesheet" href="/static/css/styles.css">
+    
+    <title>
+        {% block title %}
+        Curso FlaskAPP
+        {% endblock %}
+    </title>
+    
+    <link rel="stylesheet" href="{{url_for('static', filename='css/styles.css')}}">
 </head>
 
 <body>
 {% block content %}
     <header>
-        {% block menu %}
-        <nav>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Blog</a></li>
-                <li><a href="{{url_for('graficos_js')}}">Graficos</a></li>
-                <li><a href="{{url_for('curso_js')}}">Curso JavaScript</a></li>
-            </ul>
-        </nav>
-        {% endblock %}
+    	{% include 'navbar.html' %}
     </header>
 {% endblock %}
 
